@@ -641,7 +641,7 @@
 		"interpolation": {
 			"patterns": [
                 {
-                    "include": "#arithmetic_dollar"
+                    "include": "#arithmetic_no_dollar"
                 },
                 {
                     "include": "#subshell_dollar"

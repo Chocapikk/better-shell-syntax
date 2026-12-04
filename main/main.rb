@@ -353,7 +353,7 @@ require_relative './tokens.rb'
         includes: [ :normal_context ]
     )
     
-    possible_pre_command_characters   = /(?:^|;|\||&|!|\(|\{|\`)/
+    possible_pre_command_characters   = /^|;|\||&|!|\(|\{|\`/
     basic_possible_command_start      = lookAheadToAvoid(/(?:!|&|\||\(|\)|\{|\[|<|>|#|\n|$|;|[ \t])/)
     possible_argument_start  = lookAheadToAvoid(/(?:&|\||\(|\[|#|\n|$|;)/)
     command_end              = lookAheadFor(/;|\||&|\n|\)|\`|\{|\}|[ \t]*#|\]/).lookBehindToAvoid(/\\/)

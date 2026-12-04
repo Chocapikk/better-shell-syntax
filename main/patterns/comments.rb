@@ -6,7 +6,7 @@ require_relative walk_up_until("paths.rb")
 
 export = Grammar.new_exportable_grammar
 export.external_repos = [ # patterns that are imported
-    :line_continuation_character
+    :line_continuation
 ]
 export.exports = [ # patterns that are exported
     :line_comment,
@@ -28,7 +28,7 @@ export[:line_comment] = PatternRange.new(
     ),
     # a newline that doesnt have a line continuation
     end_pattern: lookBehindFor(/\n/).lookBehindToAvoid(/\\\n/),
-    includes: [ :line_continuation_character ]
+    includes: [ :line_continuation ]
 )
 
 # 
